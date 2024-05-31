@@ -1,0 +1,1 @@
+Welcome to the BE05-FIN-2TEAM-MINGLECRM-BACKEND wiki!
